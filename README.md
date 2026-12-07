@@ -2,6 +2,10 @@
 
 # Laravel Rust Klaviyo
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-klaviyo?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-klaviyo/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-klaviyo/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-klaviyo/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-klaviyo?style=flat-square)](LICENSE.md)
+
 [Klaviyo](https://www.klaviyo.com/) API client for [Laravel for Rust](https://laravel.com/rust): profiles, lists and list membership, events, campaigns, flows, metrics, segments and templates. Sends the `revision` header Klaviyo's JSON:API needs.
 
 Rust port of [jeffersongoncalves/laravel-klaviyo](https://github.com/jeffersongoncalves/laravel-klaviyo). Collections share one `Resource` type (`list`, `get`); writes sit on the client.
