@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-klaviyo](https://github.com/jeffersongo
 
 ```toml
 [dependencies]
-laravel-rust-klaviyo = "0.1"
+jeffersongoncalves-laravel-rust-klaviyo = "0.1"
 ```
 
 ```rust
